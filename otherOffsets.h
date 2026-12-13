@@ -1,4 +1,3 @@
-
 namespace Offsets {
     inline std::string ClientVersion = "version-70bb79661b974de9";
 
@@ -53,10 +52,6 @@ namespace Offsets {
          inline constexpr uintptr_t ForcefieldFS = 0x6E7FA50;
          inline constexpr uintptr_t NeonFS = 0x6E7F980;
          inline constexpr uintptr_t GlassFS = 0x6E7FA90;
-    }
-
-    namespace FriendService {
-         inline constexpr uintptr_t FriendsMap = 0x240;
     }
 
     namespace WorldRoot {
